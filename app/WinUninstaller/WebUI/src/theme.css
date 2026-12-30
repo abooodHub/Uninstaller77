@@ -1,0 +1,29 @@
+/* Shared theme. Run node tools/Sync-Theme.mjs after changing a native color. */
+:root {
+  --bg-app: #121316;
+  --bg-sidebar: #0e0f12;
+  --surface-1: #18191e;
+  --surface-2: #1b1c22;
+  --surface-3: #22242b;
+  --surface-hover: #22242b;
+  --border: #2a2c34;
+  --border-subtle: #22242b;
+  --text-1: #f1f2f4;
+  --text-2: #aeb1b9;
+  --text-3: #8a8e98;
+  --accent: #00df81;
+  --accent-hover: #10e88e;
+  --accent-dark: #00b368;
+  --accent-soft: #00df811a;
+  --accent-border: #00df8140;
+  --accent-ink: #071b12;
+  --green: #00df81;
+  --green-soft: #00df811f;
+  --blue: #72b7f7;
+  --orange: #f5a623;
+  --orange-soft: #f5a6231f;
+  --red: #ef5a62;
+  --red-soft: #ef5a621f;
+  --control-radius: 6px;
+  --dialog-radius: 10px;
+}

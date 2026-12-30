@@ -1,0 +1,87 @@
+@keyframes uninstall-card-enter { from { opacity:0; transform:translateY(9px) scale(.99); } to { opacity:1; transform:none; } }
+@keyframes uninstall-orbit-pulse { 0%,100% { transform:scale(.96); opacity:.35; } 50% { transform:scale(1.04); opacity:.8; } }
+@keyframes completion-enter { from { opacity:0; transform:translateY(10px) scale(.98); } to { opacity:1; transform:none; } }
+
+/* One visual system for confirmation, running, results and leftover review. */
+
+/* Leftover tree follows the supplied cleanup-window reference. */
+
+/* Confirmation scrolls its program list while options and actions remain visible. */
+
+/* Compact, bounded queue layout: header and footer stay fixed while details scroll. */
+@keyframes small-queue-spin { to { transform:rotate(360deg); } }
+
+/* IObit-inspired uninstall carousel: the current application is encircled. */
+@keyframes carousel-ring-wait { to { transform:rotate(360deg); } }
+
+/* Windows package inventory grouped by current host inventory. */
+.windows-apps-surface { display:flex; min-height:0; flex:1; flex-direction:column; overflow:hidden; border:1px solid var(--border); border-radius:9px; background:var(--surface-1); }
+.windows-apps-surface .catalog-toolbar { flex:none; }
+.windows-app-groups { flex:1; min-height:0; overflow:auto; padding:12px 16px; }
+.windows-app-groups details { margin-bottom:9px; border:1px solid #ffffff0b; border-radius:8px; background:#14161a; }
+.windows-app-groups summary { display:flex; align-items:center; gap:10px; padding:11px 13px; color:#dce5e0; font-weight:600; cursor:pointer; list-style:none; }
+.windows-app-groups summary>bdi { margin-inline-start:auto; color:#8f9a94; }
+.windows-app-row { display:grid; grid-template-columns:22px 34px minmax(0,1fr) 100px; gap:12px; align-items:center; min-height:52px; padding:7px 14px; border-top:1px solid #ffffff08; }
+.windows-app-row strong { overflow:hidden; text-overflow:ellipsis; white-space:nowrap; font-size:12px; }
+.windows-app-state { justify-self:end; color:#00df81; font-size:11px; }
+.windows-app-row.removal-blocked .windows-app-state { color:var(--text-2); text-align:end; }
+.windows-apps-footer { position:sticky; bottom:0; display:flex; flex:none; align-items:center; gap:14px; padding:11px 16px; border-top:1px solid #ffffff10; background:#15171deF; }
+.windows-apps-footer>label { display:flex; align-items:center; gap:8px; margin-inline-end:auto; color:#a8b3ad; font-size:11px; }
+.windows-apps-footer>span { color:#aab4ae; font-size:11px; }
+.windows-apps-footer>span bdi { color:var(--accent); font-weight:700; }
+@media(max-width:620px) { .windows-app-row { grid-template-columns:20px 30px minmax(0,1fr) 65px; gap:7px; padding-inline:8px; } .windows-apps-footer { gap:7px; padding-inline:8px; } .windows-apps-footer>label { font-size:9px; } }
+
+/* Shared layout for the confirmation, progress, results, and cleanup windows. */
+.workflow-header { display:flex; flex:none; align-items:center; justify-content:space-between; height:38px; padding:0 12px; color:var(--text-2); font-size:12px; }
+.workflow-header .icon-button { width:27px; height:27px; color:var(--text-2); }
+.simple-neighbor-result { display:grid; place-items:center; height:24px; color:var(--workflow-green); }
+.result-failed .simple-neighbor-result { color:var(--red); }
+.result-partial .simple-neighbor-result,.result-cancelled .simple-neighbor-result,.result-notinstalled .simple-neighbor-result { color:var(--orange); }
+.residual-review .residual-footer .button.residual-danger:not(:disabled) { background:var(--accent); color:var(--accent-ink); border-color:transparent; box-shadow:none; }
+.residual-review .residual-footer .button.residual-danger:disabled { background:transparent; border-color:#333; color:#888; }
+.simple-result-summary { display:flex; flex-direction:column; align-items:center; text-align:center; gap:25px; color:var(--workflow-green); }
+.simple-result-summary>svg { width:70px; height:70px; stroke-width:1.1; }
+.simple-result-summary h3 { margin:0; font-size:15px; font-weight:400; line-height:1.6; color:#bcc4c9; }
+.simple-result-summary.has-failures { color:var(--orange); }
+.simple-result-list { width:100%; }
+.simple-result-row { display:flex; align-items:center; gap:10px; min-height:72px; padding:8px; border-bottom:1px solid #ffffff12; }
+.simple-result-row>div:not(.app-icon) { flex:1; min-width:0; display:flex; flex-direction:column; gap:5px; overflow-wrap:anywhere; }
+.simple-result-row strong,.simple-result-row small { font-size:12px; }
+.simple-result-row small { color:#a7b3af; }
+.simple-result-row .app-icon { flex:0 0 32px; width:32px; height:32px; }
+.simple-result-row .simple-result-reason,.simple-result-review-only,.simple-result-outcome { color:var(--orange); }
+.simple-result-row.result-failed :is(.simple-result-reason,.simple-result-outcome) { color:var(--red); }
+.simple-result-row.result-completed .simple-result-outcome { color:var(--accent); }
+.reference-result-metrics { display:flex; justify-content:center; gap:18px; margin-top:22px; }
+.reference-result-metrics>div { width:125px; min-height:145px; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:10px; border:1px solid #292929; background:#080808; border-radius:10px; }
+.reference-result-metrics svg { color:#9da6aa; }
+.reference-result-metrics strong { color:var(--workflow-green); font-size:20px; font-weight:400; }
+.reference-result-metrics span { color:#b6bdc2; font-size:12px; }
+.premium-confirm .option-row,.residual-select-toggle { display:flex; align-items:center; gap:7px; margin:0; padding:4px 0; border:0; background:transparent; color:#b3bbc2; font-size:12px; }
+.residual-reference-intro { flex:none; margin:27px var(--workflow-inset) 12px; color:#c4cbd1; font-size:15px; }
+.residual-group-empty-row { display:flex; align-items:center; gap:8px; padding:7px; color:#a8b1b8; font-size:12px; flex-wrap:wrap; }
+.residual-group-empty-row .app-icon { width:20px; height:20px; flex:0 0 20px; }
+.residual-review summary::-webkit-details-marker { display:none; }
+.residual-review summary strong { max-width:65%; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; font-weight:400; }
+.residual-review summary .app-icon { width:16px; height:16px; flex:0 0 16px; border:0; }
+.residual-review summary .app-icon-img { width:16px; height:16px; }
+.tree-expander { display:grid; place-items:center; width:12px; height:12px; flex:none; background:#2b2b2b; border-radius:2px; color:#c4c4c4; }
+.tree-expander::before { content:"+"; }
+.residual-review details[open]>summary .tree-expander::before { content:"−"; }
+.residual-group-items { margin-inline-start:6px; padding-inline-start:13px; border-inline-start:1px dotted #444; color:#aeb8be; }
+.residual-check,.residual-check-spacer { display:grid; place-items:center; width:15px; flex:none; }
+.residual-inline-path { display:block; flex:1; min-width:60px; color:#d1d5da; font:12px 'Segoe UI',sans-serif; overflow-wrap:anywhere; text-align:match-parent; }
+.residual-review-badge,.residual-item-kind { color:#c8b589; font-size:10px; }
+.residual-item-reason { flex-basis:100%; padding-inline-start:19px; color:#a6adb2; font-size:10px; }
+.residual-copy-path { border:0; background:transparent; color:#8fcfac; font-size:10px; cursor:pointer; opacity:0; }
+.residual-row:is(:hover,:focus-within) .residual-copy-path { opacity:1; }
+.residual-review .residual-footer { flex:none; border:0; background:transparent; }
+.residual-select-toggle { display:inline-flex; margin:8px var(--workflow-inset) 0; }
+.residual-delete-progress { display:grid; gap:8px; margin:3px var(--workflow-inset) 0; color:#b8c2c9; font-size:11px; }
+.residual-delete-progress progress { appearance:none; width:100%; height:4px; border:0; }
+.residual-delete-progress progress::-webkit-progress-bar { background:#222; border-radius:6px; }
+.residual-delete-progress progress::-webkit-progress-value { background:var(--workflow-green); border-radius:6px; transition:width .2s ease; }
+.residual-delete-progress bdi { overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+.residual-result-summary { display:flex; flex-wrap:wrap; gap:12px; color:#b8c6bf; font-size:12px; }
+@media(prefers-reduced-motion:reduce) { .workflow-ring-value,.residual-delete-progress progress::-webkit-progress-value { transition:none; } }
+.reduce-motion .workflow-ring-value,.reduce-motion .residual-delete-progress progress::-webkit-progress-value { transition:none; }

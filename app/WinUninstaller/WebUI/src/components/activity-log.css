@@ -1,0 +1,11 @@
+.installation-surface > p, .installation-log-body { padding-inline: 16px; }
+.installation-surface > p { margin-block: 10px; color: var(--text-2); line-height: 1.6; }
+.installation-surface .catalog-toolbar { flex-wrap: wrap; gap: 10px; }
+.installation-surface .searchbox { flex: 1 1 280px; width: auto; max-width: none; }
+.installation-surface .windows-app-groups { flex: 1; min-height: 0; overflow: auto; padding: 12px 16px; }
+.installation-log { margin-bottom: 9px; border: 1px solid var(--border); border-radius: 8px; background: var(--surface-2); }
+.installation-log summary { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 11px 13px; color: var(--text-1); font-weight: 600; cursor: pointer; list-style: none; }
+.installation-log-body { overflow-wrap: anywhere; padding-bottom: 12px; font-size: 12px; color: var(--text-2); }
+.installation-log-body ul { list-style: none; padding: 0; margin: 8px 0 0; }
+.installation-log-body li { padding-block: 6px; border-block-start: 1px solid var(--border-subtle); }
+.installation-log-body small { display: block; color: var(--text-3); margin-top: 3px; }

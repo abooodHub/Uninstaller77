@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "rules": [
+    {
+      "name": "Microsoft Visual Studio Code (User)",
+      "publisher": "Microsoft Corporation",
+      "folderAliases": ["Code"],
+      "registryAliases": ["Microsoft VS Code"]
+    },
+    {
+      "name": "Microsoft Edge WebView2 Runtime",
+      "publisher": "Microsoft Corporation",
+      "reviewOnly": true
+    }
+  ]
+}

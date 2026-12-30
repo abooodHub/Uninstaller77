@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "releaseRetention": {
+    "keepCurrentRelease": true,
+    "trustedRollbackVersions": 2,
+    "publishedInstallersProtected": true,
+    "rollbackInstallerAndChecksumStayTogether": true,
+    "uniqueReleaseEvidenceProtected": true,
+    "olderUnpublishedRollbackReviewOnly": true
+  },
+  "buildSessions": {
+    "temporaryLocation": "%TEMP%/Uninstaller77/build-sessions/<RunId>",
+    "suggestedReviewAfterDays": 30,
+    "failedOrInterruptedSessionsRequireManualReview": true,
+    "automaticCleanup": false
+  },
+  "testEvidence": {
+    "location": "reports/test-evidence/<RunId>",
+    "retainUniqueEvidence": true,
+    "automaticCleanup": false
+  },
+  "referenceData": {
+    "keepGhidraAndJdkInExistingReferenceLocations": true,
+    "copyIntoRoutineBuildSessions": false
+  },
+  "payloadDeduplication": {
+    "comparison": "Complete relative-path, byte-count and SHA-256 tree comparison against validated current payload",
+    "hardlinks": false,
+    "rewritePackageContents": false
+  },
+  "manifestIntegrity": {
+    "detachedSHA256": true,
+    "isDigitalSignature": false,
+    "provesPublisherIdentity": false
+  }
+}

@@ -1,0 +1,12 @@
+.workspace-tools details { border-top: 1px solid var(--border, #353a40); padding: 12px 0; }
+.workspace-tools summary { cursor: pointer; font-weight: 600; }
+.workspace-tools details p { margin: 8px 0; }
+.workspace-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 10px 0; }
+.workspace-actions input, .workspace-actions select { min-height: 34px; border: 1px solid #454b52; border-radius: 6px; background: #171a1e; color: #e8eaed; padding: 5px 10px; max-width: 100%; }
+.workspace-scroll { max-height: 300px; overflow: auto; }
+.workspace-line, .workspace-size { display: flex; gap: 12px; align-items: center; padding: 8px 0; border-bottom: 1px solid #30353a; }
+.workspace-line { justify-content: space-between; overflow-wrap: anywhere; }
+.workspace-line small { display: block; opacity: .75; }
+.workspace-size > bdi { width: 35%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.workspace-size progress { flex: 1; min-width: 30px; height: 9px; accent-color: #00d998; }
+.workspace-size small { min-width: 75px; text-align: end; }

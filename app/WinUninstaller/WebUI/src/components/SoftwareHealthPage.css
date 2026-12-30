@@ -1,0 +1,6 @@
+.main-panel .health-toolbar { flex-wrap: wrap; }
+.main-panel .health-toolbar [role="status"] { margin-inline-start: auto; color: var(--text-2); }
+.main-panel .health-checks { display: grid; gap: 8px; padding: 14px; overflow: auto; min-height: 0; }
+.main-panel .health-check summary { gap: 8px 16px; flex-wrap: wrap; }
+.main-panel .health-check summary span { font-size: 12px; color: var(--text-2); }
+.main-panel .health-check .installation-log-body { padding-block-end: 12px; }

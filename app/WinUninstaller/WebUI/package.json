@@ -1,0 +1,28 @@
+{
+  "name": "webui",
+  "private": true,
+  "version": "1.1.2",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "budget": "node tests/bundle-budget.mjs",
+    "test": "node ../../../tools/Sync-Theme.mjs --check && node tests/host-contract-audit.mjs && node --test tests/presentation.test.ts ../../../tests/retired/WebUI/presentation.test.ts",
+    "lint": "oxlint",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "lucide-react": "^1.68.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.2",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.1.2",
+    "oxlint": "^1.88.0",
+    "typescript": "~6.0.3",
+    "vite": "^8.3.8"
+  }
+}
